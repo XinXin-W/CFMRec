@@ -9,7 +9,7 @@ The code has been tested running under Python 3.7.12. The required packages are 
 - scipy==1.7.3
 - pandas==1.3.5
 # Dataset
-We provide Gowalla_yiding_u5_s3(Gowalla) dataset.
+We provide Gowalla_yiding_u5_s3_ratio_u0_i0(Gowalla) dataset.
 - .\dataset\Gowalla_yiding_u5_s3.rating and Gowalla_yiding_u5_s3.uu
 - Each line is a user with her/his positive interactions with items: userID \ itemID \ ratings \time.
 - Each user has more than 10 associated actions.
