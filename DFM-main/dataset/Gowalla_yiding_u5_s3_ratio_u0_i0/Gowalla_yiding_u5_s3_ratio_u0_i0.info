@@ -1,0 +1,20 @@
+2024-04-11 19:44:51.028: 
+columns = UIRT
+filename = dataset/Gowalla_yiding_u5_s3.rating
+sep = ,
+item_min = 0
+user_min = 0
+remap_user_id = True
+remap_item_id = True
+split_by = ratio
+train = 0.7
+valid = 0.0
+test = 0.3
+by_time = True
+2024-04-11 19:44:51.028: Data statistic:
+2024-04-11 19:44:51.028: The number of users: 5303
+2024-04-11 19:44:51.028: The number of items: 32361
+2024-04-11 19:44:51.028: The number of ratings: 357144
+2024-04-11 19:44:51.029: Average actions of users: 67.35
+2024-04-11 19:44:51.029: Average actions of items: 11.04
+2024-04-11 19:44:51.029: The sparsity of the dataset: 99.791887%
